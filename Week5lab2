@@ -1,0 +1,110 @@
+// Problem 1
+//class BoardingPass {
+//    String seatNUmber;
+//    String gate;
+//
+//    BoardingPass(String seatNUmber, String gate) {
+//        this.seatNUmber = seatNUmber;
+//        this.gate = gate;
+//    }
+//
+//    public String toString() {
+//        return "seat: " + seatNUmber + "gate: " + gate;
+//    }
+//}
+//
+//class Flight {
+//    String flightID;
+//    String destination;
+//    BoardingPass pass;
+//
+//    Flight(String flightID, String destination,
+//           String seatNumber, String gate) {
+//        this.flightID = flightID;
+//        this.destination = destination;
+//        pass = new BoardingPass(seatNumber, gate);
+//    }
+//    void display() {
+//        System.out.println(flightID + " to " + destination);
+//        System.out.println(pass);
+//    }
+//}
+//public class week5lab2 {
+//    public void main(String[] args){
+//        Flight a= new Flight("ID300" ,  "Samarkand", "345", "u3");
+//        a.display();
+//    }
+//}
+
+//Problem 2
+//class SmartDevice{
+//    private String brand;
+//    private boolean isPowerOn;
+//SmartDevice(String brand){
+//    this.brand = brand;
+//    this.isPowerOn=false;
+//}
+//void turnOn(){
+//    isPowerOn=true;
+//}
+//public String toString(){
+//    return brand + " is " + (isPowerOn ? "ON" : "OFF");
+//}
+//}
+//class Hub<T>{
+//    T device;
+//    void storeDevice(T item){
+//        device = item;
+//    }
+//    T getDevice(){
+//        return device;
+//    }
+//    void status(){
+//        System.out.println(device);
+//    }
+//}
+//public class week5lab2 {
+//    public static void main(String[] args) {
+//        SmartDevice jalol = new SmartDevice("Samsung");
+//        jalol.turnOn();
+//        Hub<SmartDevice> hub = new Hub<>();
+//        hub.storeDevice(jalol);
+//        hub.status();
+//    }
+//}
+
+
+//Problem 3
+//class Book{
+//    private String title;
+//    private String author;
+//    Book(String title, String author){
+//        this.title=title;
+//        this.author=author;
+//    }
+//    public String getTitle(){
+//        return title;
+//    }
+//}
+//class Professor{
+//    private String name;
+//    public Professor(String name){
+//        this.name=name;
+//    }
+//    public String getName(){
+//        return name;
+//    }
+//}
+//class librarySystem{
+//    public void chekout(Professor p, Book b){
+//        System.out.println(p.getName()+ " has cheked out "+ b.getTitle()+ " for research.");
+//    }
+//}
+//public class week5lab2 {
+//    public static void main(String[] args){
+//        Professor professor=new Professor("Nargiza");
+//        Book book = new Book("Java basics ", "Someone");
+//        librarySystem library=new librarySystem();
+//        library.chekout(professor,book);
+//    }
+//}
